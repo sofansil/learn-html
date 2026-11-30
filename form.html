@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>요소 살펴보기</title>
+  </head>
+  <body>
+    <h2>Form의 다양한 입력 요수</h2>
+    <form>
+      <div>사용자 ID</div>
+      <input type="text" name="username" placeholder="이름을 입력하세요" />
+
+      <div>사용자 Password</div>
+      <input
+        type="password"
+        name="password"
+        placeholder="비밀번호를 입력하세요"
+        required
+      />
+
+      <!-- 로그인 버튼 - 첫번째 방법-->
+      <!-- <input type="submit" value="로그인" /> -->
+
+      <!-- 로그인 버튼 - 두번째 방법-->
+      <button type="submit">로그인</button>
+
+      <!-- 입력 요소 선택-->
+      <h3>취미를 선택해주세요</h3>
+      <input type="checkbox" /> 독서 <input type="checkbox" /> 영화감상
+      <input type="checkbox" /> 러닝 <input type="checkbox" /> 코바늘
+      <input type="checkbox" /> 요리
+    </form>
+  </body>
+</html>
