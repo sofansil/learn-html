@@ -1,0 +1,43 @@
+h1 {
+  color: rgb(4, 83, 93);
+}
+
+p{
+  color: blue;
+}
+
+#orange {
+  background-color: orange;
+}
+
+#strawberry {
+  background-color: pink;
+} 
+
+.list {
+  background-color:aquamarine ;
+}
+
+.parentBox {
+  background-color:beige;
+}
+
+/* 자손 선택자 */
+.parentBox .children {
+  color: coral;
+}
+
+/* 자식 선택자 */
+.parentBox > .children {
+  color: rgb(122, 58, 35);
+}
+
+/* 인접 형제 선택자 */
+.top-item + .list {
+  background-color: brown;
+}
+
+/* 일반 형제 선택자 */
+.list ~ .list {
+  margin-top: 8px;
+}

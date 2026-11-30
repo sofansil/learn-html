@@ -4,6 +4,17 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Younsel Homepage</title>
+    <!-- 외부 스타일시트-->
+    <link rel="stylesheet" href="./styles.css" />
+
+    <!-- 내부 스타일시트-->
+    <style>
+      p {
+        color:blueviolet
+        font-size: 16px;
+        line-height: 1.5;
+      }
+    </style>
   </head>
   <body>
     <p>안녕하세요. 이건 p 태그입니다.</p>
@@ -11,13 +22,13 @@
     <a href="https://www.naver.com" target="_blank">네이버로 이동하기</a>
     <!-- 주석의 단축키는 Ctrl + / -->
     <!-- 미션: 구글로 이동하는 버튼을 만들고 기능 구현하기 -->
-    <p style="color: red">빈줄 1 color red</p>
-    <p style="color: green">빈줄 2 color green</p>
-    <p style="color: blue">빈줄 3 color blue</p>
+    <p>빈줄 1 color red</p>
+    <p>빈줄 2 color green</p>
+    <p>빈줄 3 color blue</p>
     <a href="https://www.google.com" target="_blank">구글로 이동하기</a>
     <p></p>
     <!-- 제목 태그 -->
-    <h1 style="color: red">h1태그입니다.</h1>
+    <h1>h1태그입니다.</h1>
     <h2>h2태그입니다.</h2>
     <h3>h3태그입니다.</h3>
     <h4>h4태그입니다.</h4>
@@ -27,19 +38,19 @@
     <hr />
     <!-- 단어 태그 -->
     <p>
-      Lorem:
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eaque aliquam
+      neque porro officia quia accusantium doloremque pariatur excepturi
+      repellat quisquam facilis, nihil distinctio mollitia repellendus, atque
+      architecto! Ad, quia quisquam. Lorem:
       <strong>강조된 <span style="background-color: red">단어</span></strong
       >입니다. 테스트 하는 중이에요.
     </p>
-    <p>Lorem: <em>기울어진 단어</em>입니다.</p>
-    <p>Lorem: <u>밑줄 단어</u>입니다.</p>
-    <p>Lorem: <mark>형광펜 단어</mark>입니다.</p>
-    <p>Lorem: <del>취소선 단어</del>입니다.</p>
+
     <!-- 이미지 태그 -->
     <h2>이미지 태그 예시</h2>
     <img
-      src="https://i.namu.wiki/i/2ET1x6cYRuH3HrNT7mgvQepFvAAM9AkGJ-G19y2RWc1VsTDC9Xx60A_gFwMc6ro_n-_jRExUNKmuegHk8NwpSg.webp"
-      alt="리센느 이미지"
+      src="https://cdn.mediafine.co.kr/news/photo/202611/95961_135812_5327.jpeg"
+      alt="아일릿 이미지"
       width="300"
     />
 
@@ -47,18 +58,18 @@
     <h3>UnOrdered List</h3>
     <ul>
       <li>사과</li>
-      <li>오렌지</li>
+      <li id="orange">오렌지</li>
       <li>감</li>
-      <li>딸기</li>
+      <li id="strawberry">딸기</li>
     </ul>
 
     <!-- Ordered List: 순서가 중요한 목록 -->
     <h3>Ordered List</h3>
     <ol type="1">
-      <li>사과</li>
-      <li>오렌지</li>
-      <li>감</li>
-      <li>딸기</li>
+      <li class="list top-item">사과</li>
+      <li class="list">오렌지</li>
+      <li class="list">감</li>
+      <li class="list">딸기</li>
     </ol>
 
     <!-- 정의 리스트-->
@@ -71,5 +82,15 @@
       <dt>JavaScript</dt>
       <dd>웹 페이지에 동적인 기능을 추가하는 언어</dd>
     </dl>
+
+    <!-- 결합자-->
+    <div class="parentBox">
+      부모 박스
+      <div>
+        <p class="children">자식 박스1</p>
+        <p class="children">자식 박스2</p>
+        <p class="children">자식 박스3</p>
+      </div>
+    </div>
   </body>
 </html>
