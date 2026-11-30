@@ -41,3 +41,24 @@ p{
 .list ~ .list {
   margin-top: 8px;
 }
+
+/* 가상 선택자 */
+.btn { 
+  background-color: #55efc4; 
+  border: none; 
+  cursor: pointer; 
+  padding: 8px 12px; 
+  border-radius: 8px;
+  scale: 1;
+  transition: 1s all;
+  margin: 20px;
+}
+
+/* 마우스를 올렸을 때 스타일 */
+.btn:hover {
+  background-color: #a29bfe;
+  scale: 1.3;
+}
+
+
+
